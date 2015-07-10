@@ -1,2 +1,2 @@
-Welcome to the ubebetter wiki!
+Welcome to the ubebetter wiki! Edit
 
